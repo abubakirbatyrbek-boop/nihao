@@ -8,7 +8,15 @@ const T = {
     brandSub:'Қытай тілі · қазақша және орысша', navCourses:'Курстар', navMe:'Менің оқуым', navFeedback:'Кері байланыс', navAbout:'Біз туралы',
     login:'Кіру / Тіркелу', logout:'Шығу', footer:'Күн сайын аздап — қытайша сөйлеуге бір қадам жақын.',
     heroEyebrow:'Қазақ және орыс тілінде сөйлейтіндерге арналған', heroTitle:'Қытай тілін нөлден бастаңыз', heroText:'Пиньинь мен тондардан бастап, күнделікті сөйлесуге, иероглифтерге және жұмыс жағдаяттарына дейін. Әр сөйлемнің дыбысы мен жаттығуы бар. Тегін.',
-    heroBy:'Қазақстанда тұратын аудармашы жасаған', heroCourses:'Курстарды көру', hcTr:'Сәлем!', hcTones:'Төрт тон — төрт мағына', hcTap:'Басып тыңдаңыз', about:'Біз туралы',
+    heroBy:'Қазақстанда тұратын аудармашы жасаған', heroCourses:'Курстарды көру', hcTr:'Сәлем!', hcTones:'Төрт тон — төрт мағына', hcTap:'Басып тыңдаңыз', hcStrokes:'✍ Жазылу ретін көру', factCourses:'курс', factAudio:'дыбыс жазбасы', factWords:'HSK 1–2 сөзі',
+    tonesEyebrow:'Тондар', tonesTitle:'Бір буын — төрт мағына', tonesText:'Қытай тілінде тон өзгерсе, сөз де өзгереді. Әр тонды басып тыңдаңыз.',
+    toneMean1:'ана', toneMean2:'кендір', toneMean3:'ат', toneMean4:'ұрысу', toneShape1:'биік, тегіс', toneShape2:'жоғары көтеріледі', toneShape3:'төмен түсіп, көтеріледі', toneShape4:'күрт түседі',
+    whyEyebrow:'Неге Нихао', whyTitle:'Тыңдаймыз, жазамыз, сөйлейміз.',
+    why1t:'Әр сөйлемнің дыбысы бар', why1:'1 800-ден астам дыбыс жазбасы, қалыпты және баяу жылдамдықпен. Кез келген сөзді басып тыңдауға болады.',
+    why2t:'Иероглифті өзіңіз жазасыз', why2:'Әр жаңа сөзді саусақпен жазып көресіз: алдымен үлгі бойынша, сосын жатқа. Әр сызық тексеріледі.',
+    why3t:'HSK 3.0-ге дайындық', why3:'2025 жылғы ресми бағдарлама: HSK 1–2 сөздері мен грамматикасы және 40 сұрақтық сынақ емтиханы.',
+    authorQuote:'2013 жылы Қытайдан Қазақстанға көшіп келдім, қазір аудармашымын. Қытай тілін үйренгісі келетін достарыма арнап осы сайтты жасадым.', authorBy:'Сайт авторы',
+    ctaTitle:'Бірінші буыннан бастаңыз.', ctaText:'Толығымен тегін. Тіркелмей-ақ оқуға болады.', footLearn:'Оқу', footAbout:'Жоба туралы',about:'Біз туралы',
     todayTitle:'Бүгінгі оқу', lastAt:'Соңғы сабақ', notStarted:'Әлі бастамадыңыз', startFirst:'Бірінші сабақтан бастаңыз', continue:'Жалғастыру', chooseCourse:'Курс таңдау',
     goals:'Бүгінгі мақсат', goalLesson:'1 сабақ өту', goalLessonNote:'Сабақтың жаттығуын бітірсеңіз болды', goalReview:'Қателерді қайталау', noDue:'Бүгін қайталайтын ештеңе жоқ', dueN:n=>n+' сөз қайталауды күтіп тұр',
     streak:n=>'🔥 '+n+' күн қатарынан', streak0:'Бүгін бір сабақ өтіп, сериясын бастаңыз', allDone:'Бүгінгі мақсат орындалды 🎉', go:'Бастау', review:'Қайталау',
@@ -45,7 +53,15 @@ const T = {
     brandSub:'Китайский · на казахском и русском', navCourses:'Курсы', navMe:'Моё обучение', navFeedback:'Обратная связь', navAbout:'О проекте',
     login:'Вход / Регистрация', logout:'Выйти', footer:'Понемногу каждый день — и вы заговорите по-китайски.',
     heroEyebrow:'Для тех, кто говорит по-казахски и по-русски', heroTitle:'Китайский язык с нуля', heroText:'От пиньиня и тонов до разговорных фраз, иероглифов и рабочих ситуаций. У каждой фразы есть озвучка и упражнения. Бесплатно.',
-    heroBy:'Сделано переводчиком, живущим в Казахстане', heroCourses:'Смотреть курсы', hcTr:'Привет!', hcTones:'Четыре тона — четыре смысла', hcTap:'Нажмите, чтобы послушать', about:'О проекте',
+    heroBy:'Сделано переводчиком, живущим в Казахстане', heroCourses:'Смотреть курсы', hcTr:'Привет!', hcTones:'Четыре тона — четыре смысла', hcTap:'Нажмите, чтобы послушать', hcStrokes:'✍ Порядок черт', factCourses:'курса', factAudio:'аудиозаписей', factWords:'слова HSK 1–2',
+    tonesEyebrow:'Тоны', tonesTitle:'Один слог — четыре смысла', tonesText:'В китайском меняется тон — меняется слово. Нажмите на любой тон, чтобы послушать.',
+    toneMean1:'мама', toneMean2:'конопля', toneMean3:'лошадь', toneMean4:'ругать', toneShape1:'высокий, ровный', toneShape2:'поднимается', toneShape3:'вниз и вверх', toneShape4:'резко падает',
+    whyEyebrow:'Почему Нихао', whyTitle:'Слушаем, пишем, говорим.',
+    why1t:'У каждой фразы есть звук', why1:'Более 1 800 аудиозаписей в обычном и медленном темпе. Любое слово можно послушать.',
+    why2t:'Иероглифы пишете сами', why2:'Каждое новое слово прописываете пальцем: сначала по образцу, потом по памяти. Каждая черта проверяется.',
+    why3t:'Подготовка к HSK 3.0', why3:'Официальная программа 2025 года: слова и грамматика HSK 1–2 и пробный экзамен из 40 вопросов.',
+    authorQuote:'С 2013 года живу в Казахстане, приехав из Китая, и работаю переводчиком. Этот сайт — для друзей, которые хотят выучить китайский.', authorBy:'Автор сайта',
+    ctaTitle:'Начните с первого слога.', ctaText:'Полностью бесплатно. Можно учиться без регистрации.', footLearn:'Учёба', footAbout:'О проекте',about:'О проекте',
     todayTitle:'Учёба сегодня', lastAt:'Последний урок', notStarted:'Вы ещё не начали', startFirst:'Начните с первого урока', continue:'Продолжить', chooseCourse:'Выбрать курс',
     goals:'Цели на сегодня', goalLesson:'Пройти 1 урок', goalLessonNote:'Достаточно выполнить упражнение урока', goalReview:'Повторить ошибки', noDue:'Сегодня повторять нечего', dueN:n=>n+' слов ждут повторения',
     streak:n=>'🔥 '+n+' дн. подряд', streak0:'Пройдите урок сегодня, чтобы начать серию', allDone:'Цели на сегодня выполнены 🎉', go:'Начать', review:'Повторить',
@@ -351,6 +367,22 @@ const pct = (a, b) => Math.round(a / (b || 1) * 100);
 const meter = p => `<span class="meter" role="progressbar" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></span>`;
 
 /* ---------- home ---------- */
+// Hero: 你好 written stroke by stroke in ink (hanzi-writer). The static characters stay if the library
+// cannot load; with reduced motion the characters are shown finished, without animation.
+function heroInk() {
+  const ink = document.getElementById('heroInk'), card = ink?.closest('.hero-card'); if (!ink || ink.dataset.ready) return;
+  ink.dataset.ready = '1'; // home() re-renders after sign-in; draw the writers only once
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  loadHanziWriter().then(HW => {
+    const boxes = [...ink.querySelectorAll('[data-ch]')], size = Math.round(boxes[0].clientWidth || 120);
+    const writers = boxes.map(b => HW.create(b, b.dataset.ch, {width:size, height:size, padding:4, showOutline:false, showCharacter:reduce,
+      strokeColor:'#161a18', strokeAnimationSpeed:1.25, delayBetweenStrokes:110}));
+    card.classList.add('inked');
+    const write = async () => { for (const w of writers) { w.hideCharacter(); } for (const w of writers) await w.animateCharacter(); };
+    if (!reduce) setTimeout(write, 500);
+    const replay = document.getElementById('heroReplay'); if (replay) replay.onclick = () => write();
+  }).catch(() => {});
+}
 function home() {
   const s = Store.state(), d = s.daily?.date === Store.dayKey() ? s.daily : {lessons:0}, due = Store.due().length, last = s.last && findLesson(s.last.id);
   const goals = [
@@ -361,13 +393,18 @@ function home() {
   const startUrl = last ? lessonUrl(last) : nextStep(COURSES[0]);
   const card = `<div class="today-main"><span class="eyebrow">${t('todayTitle')}</span>${last ? `<small>${t('lastAt')}</small><strong>${esc(L(last.course.title))} · ${esc(lessonTitle(last))}</strong><a class="primary-btn" href="${startUrl}">${t('continue')} →</a>`
       : `<small>${t('notStarted')}</small><strong>${t('startFirst')}</strong><a class="primary-btn" href="${startUrl}">${t('start')} →</a>`}</div>
-    <div class="today-goals"><h3>${goals.every(g => g.ok) ? t('allDone') : t('goals')}</h3>
+    <div class="today-goals"><h2 class="h3">${goals.every(g => g.ok) ? t('allDone') : t('goals')}</h2>
     <ul class="goals">${goals.map(g => `<li class="${g.ok ? 'done' : ''}"><span class="mark">${g.ok ? '✓' : ''}</span><span><b>${g.label}</b><small>${esc(g.note)}</small></span><a class="goal-btn" href="${g.url}">${g.b} →</a></li>`).join('')}</ul>
     <p class="streak">${Store.streak(s.days) ? t('streak', Store.streak(s.days)) : t('streak0')}</p></div>${Auth.user() ? '' : `<p class="signup-hint">💾 ${t('signupHint')}</p>`}`;
   document.getElementById('todayCard').innerHTML = card;
-  const heroStart = document.getElementById('heroStart'); if (heroStart) { heroStart.href = startUrl; heroStart.textContent = (last ? t('continue') : t('start')) + ' →'; }
+  document.querySelectorAll('#heroStart, #ctaStart').forEach(a => { a.href = startUrl; a.textContent = (last ? t('continue') : t('start')) + ' →'; });
   const heroPlay = document.getElementById('heroPlay'); if (heroPlay) heroPlay.onclick = () => Audio2.play('你好！');
-  document.querySelectorAll('[data-tone]').forEach(b => b.onclick = () => Audio2.play(b.dataset.tone));
+  heroInk();
+  // Tone cards: play the syllable and draw its pitch contour again.
+  document.querySelectorAll('[data-tone]').forEach(b => b.onclick = () => {
+    Audio2.play(b.dataset.tone);
+    b.classList.remove('play'); void b.offsetWidth; b.classList.add('play');
+  });
   // HSK section: one card per level, plus the levels still to come.
   const hskList = document.getElementById('hskList');
   if (hskList) hskList.innerHTML = COURSES.filter(c => c.hsk).map(c => {
