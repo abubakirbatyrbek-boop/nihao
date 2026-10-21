@@ -5,7 +5,8 @@
 /* ---------- interface language ---------- */
 const T = {
   kk: {
-    brandSub:'Қытай тілі · қазақша және орысша', navCourses:'Курстар', navMe:'Менің оқуым', navFeedback:'Кері байланыс', navAbout:'Біз туралы',
+    brandSub:'Қытай тілі · қазақша және орысша', navHome:'Басты бет', loginShort:'Кіру', sHome:'Басты', sCourses:'Курстар', sMe:'Оқуым', sFeedback:'Байланыс', sAbout:'Туралы', navCourses:'Курстар', allCourses:'Барлық курстар →', routeEyebrow:'Қайдан бастау керек', coursesTitle:'Барлық курстар',
+    coursesText:'Төрт негізгі курс ретімен және HSK 3.0 емтиханына дайындық. Кез келген курсты таңдап, бірден бастаңыз.', navMe:'Менің оқуым', navFeedback:'Кері байланыс', navAbout:'Біз туралы',
     login:'Кіру / Тіркелу', logout:'Шығу', footer:'Күн сайын аздап — қытайша сөйлеуге бір қадам жақын.',
     heroEyebrow:'Қазақ және орыс тілінде сөйлейтіндерге арналған', heroTitle:'Қытай тілін нөлден бастаңыз', heroText:'Пиньинь мен тондардан бастап, күнделікті сөйлесуге, иероглифтерге және жұмыс жағдаяттарына дейін. Әр сөйлемнің дыбысы мен жаттығуы бар. Тегін.',
     heroBy:'Қазақстанда тұратын аудармашы жасаған', heroCourses:'Курстарды көру', hcTr:'Сәлем!', hcTones:'Төрт тон — төрт мағына', hcTap:'Басып тыңдаңыз', hcStrokes:'✍ Жазылу ретін көру', factCourses:'курс', factAudio:'дыбыс жазбасы', factWords:'HSK 1–2 сөзі',
@@ -50,7 +51,8 @@ const T = {
     loading:'Жүктелуде…', notFound:'Сабақ табылмады.', tabWords:'Сөздер', tabGram:'Грамматика', vCards:'Карточкалар', vQuiz:'Тексеру: барлық сөз', vShow:'Мағынасын көру', vYes:'✓ Білемін', vNo:'✗ Білмеймін', sWrite:'Сөйлемді жазып көріңіз', sWriteDone:'Жарайсыз! Сөйлем жазылды.', writeFirst:'Енді жоғарыдағы жазу жаттығуын аяқтаңыз — содан кейін келесі сабақ ашылады.',exHelp:'Мысалды басып тыңдаңыз. Әр мысалдың астында — сөзбе-сөз аудармасы.',vListen:'Тыңдау', vWrite:'Жазып үйреніңіз', vTrace:'1. Үлгі бойынша жазыңыз', vRecall:'2. Енді жатқа жазыңыз', vWriteDone:'Жарайсыз! Енді сөзді білесіз бе?', vWriteSkip:'Жазу құралы жүктелмеді — бұл қадам өткізілді.',vHint1:'Иероглифке қарап, дыбысын тыңдап, мағынасын еске түсіріңіз.', vHint2:'Білсеңіз — «Білемін». Білмесеңіз, карточка тағы шығады және 10 минуттан кейін қайталауға түседі.', vDone:n=>n+' сөздің бәрі тексерілді!', vDoneWrong:n=>n+' қате болды — ол сөздер қайталау тізімінде.', vDonePerfect:'Бірде-бір қате жоқ!', vAgain:'Карточкаларды қайталау', mockShort:'40 сұрақ · 60% өту шегі', grammar:'Грамматика', qSentence:'Сөйлемнің мағынасын таңдаңыз', qHearSentence:'Тыңдап, сөйлемнің мағынасын таңдаңыз', qFill:'Бос орынға сәйкес сөзді таңдаңыз', qOrder:'Сөздерді дұрыс ретпен басыңыз', check:'Тексеру', hskTitle:'HSK-ға дайындық', hskText:'HSK 3.0 — Қытайдың ресми тіл емтиханы (1–9 деңгей). Жаңа нұсқа 2026 жылғы 13 желтоқсаннан бастап өтеді. Сабақтар 2025 жылғы ресми бағдарлама бойынша.', hskWords:n=>n+' сөз', hskLearn:'Сөздерді оқу', hskMock:'Сынақ тест', hskSoon:'Келесі деңгейлер дайындалуда. Алдымен 1–2-деңгейді меңгеріңіз.', mockBest:p=>'тест: '+p+'%', mockInfo:l=>'HSK '+l+' сөздері мен грамматикасы бойынша 40 сұрақ: 20 тыңдау, 20 оқу (сөздер, сөйлемдер, бос орын). Өту шегі — 60%.', mockStart:'Тестті бастау', mockTitle:l=>'HSK '+l+' сынақ тесті', secListen:'Тыңдау', secRead:'Оқу', qHearChar:'Тыңдап, иероглифті таңдаңыз', qPinyin:'Пиньиньге сай иероглифті таңдаңыз', mockNote:'Бұл ресми емтихан емес, бірақ формасы HSK-ға ұқсас: тыңдау және оқу. Қате жауаптар қайталау тізіміне түседі.', mockPassed:'Өту шегінен асты!', mockFailed:'Әзірге 60%-ға жетпеді', mockAfter:'Қате сөздер «Қайталау» бөліміне қосылды. Оларды қайталап, тестті қайта тапсырыңыз.', pyOn:'Пиньинь: көрсету', pyOff:'Пиньинь: жасыру', syll:n=>'Кеңес: '+n+' буын'
   },
   ru: {
-    brandSub:'Китайский · на казахском и русском', navCourses:'Курсы', navMe:'Моё обучение', navFeedback:'Обратная связь', navAbout:'О проекте',
+    brandSub:'Китайский · на казахском и русском', navHome:'Главная', loginShort:'Вход', sHome:'Главная', sCourses:'Курсы', sMe:'Обучение', sFeedback:'Связь', sAbout:'О проекте', navCourses:'Курсы', allCourses:'Все курсы →', routeEyebrow:'С чего начать', coursesTitle:'Все курсы',
+    coursesText:'Четыре основных курса по порядку и подготовка к экзамену HSK 3.0. Выберите любой курс и начните сразу.', navMe:'Моё обучение', navFeedback:'Обратная связь', navAbout:'О проекте',
     login:'Вход / Регистрация', logout:'Выйти', footer:'Понемногу каждый день — и вы заговорите по-китайски.',
     heroEyebrow:'Для тех, кто говорит по-казахски и по-русски', heroTitle:'Китайский язык с нуля', heroText:'От пиньиня и тонов до разговорных фраз, иероглифов и рабочих ситуаций. У каждой фразы есть озвучка и упражнения. Бесплатно.',
     heroBy:'Сделано переводчиком, живущим в Казахстане', heroCourses:'Смотреть курсы', hcTr:'Привет!', hcTones:'Четыре тона — четыре смысла', hcTap:'Нажмите, чтобы послушать', hcStrokes:'✍ Порядок черт', factCourses:'курса', factAudio:'аудиозаписей', factWords:'слова HSK 1–2',
@@ -347,7 +349,7 @@ const findLesson = id => { for (const c of COURSES) for (const l of allLessons(c
 function chrome() {
   document.documentElement.lang = lang === 'kk' ? 'kk' : 'ru';
   document.querySelectorAll('[data-t]').forEach(el => { el.innerHTML = t(el.dataset.t); });
-  const section = {me:'me', feedback:'feedback', about:'about'}[document.body.dataset.page] || 'home';
+  const section = {me:'me', feedback:'feedback', about:'about', courses:'courses', course:'courses', lesson:'courses', test:'courses'}[document.body.dataset.page] || 'home';
   document.querySelectorAll('[data-nav]').forEach(a => { if (a.dataset.nav === section) a.setAttribute('aria-current', 'page'); });
   document.querySelectorAll('.lang-switch button').forEach(b => {
     b.classList.toggle('active', b.dataset.lang === lang); b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
@@ -356,7 +358,7 @@ function chrome() {
   const nav = document.getElementById('authNav');
   Auth.ready.then(() => {
     const u = Auth.user(); if (!nav) return;
-    nav.innerHTML = u ? `<button type="button" class="auth-btn" id="logoutBtn" title="${esc(u.email)}">${t('logout')}</button>` : `<a class="auth-btn" href="auth.html">${t('login')}</a>`;
+    nav.innerHTML = u ? `<button type="button" class="auth-btn" id="logoutBtn" title="${esc(u.email)}">${t('logout')}</button>` : `<a class="auth-btn" href="auth.html"><span class="nl">${t('login')}</span><span class="ns">${t('loginShort')}</span></a>`;
     document.getElementById('logoutBtn')?.addEventListener('click', async () => { try { await Auth.client().auth.signOut(); } catch {} location.reload(); });
   });
 }
@@ -405,6 +407,18 @@ function home() {
     Audio2.play(b.dataset.tone);
     b.classList.remove('play'); void b.offsetWidth; b.classList.add('play');
   });
+  // Homepage shows only a short route; the full course cards live on courses.html.
+  const teaser = document.getElementById('routeTeaser');
+  if (teaser) teaser.innerHTML = COURSES.filter(c => !c.hsk).map((c, i) => {
+    const all = allLessons(c), dn = all.filter(l => Store.isDone(l.id)).length;
+    return `<a class="route-step" href="${dn ? nextStep(c) : courseUrl(c)}">${glyph(c)}<span><small>${i + 1}</small><b>${esc(L(c.title))}</b></span></a>`;
+  }).join('') + `<a class="route-step hsk" href="courses.html#hsk"><span class="glyph g-hsk1">HSK</span><span><small>+</small><b>HSK 1–2</b></span></a>`;
+  courseLists();
+}
+
+/* ---------- courses page: every course card (also used if a page has #courseList / #hskList) ---------- */
+function courses() { courseLists(); }
+function courseLists() {
   // HSK section: one card per level, plus the levels still to come.
   const hskList = document.getElementById('hskList');
   if (hskList) hskList.innerHTML = COURSES.filter(c => c.hsk).map(c => {
@@ -415,7 +429,8 @@ function home() {
     return `<article class="course-card hsk-card"><div class="course-top">${glyph(c)}<span class="course-step">${t('hskWords', nWords)} · ${g.n} ${t('tabGram').toLowerCase()}</span></div><h3>${esc(L(c.title))}</h3>
       ${line(t('tabWords'), w, courseUrl(c, 'words'))}${line(t('tabGram'), g, courseUrl(c, 'gram'))}
       <a class="hsk-part mock" href="test.html?c=${c.id}&mock=1"><span><b>${t('hskMock')}</b><small>${best ? t('mockBest', best) : t('mockShort')}</small></span><span class="arrow">→</span></a></article>`;  }).join('') + `<article class="course-card hsk-card soon"><div class="course-top"><span class="glyph g-soon">3+</span></div><h3>HSK 3–9</h3><p>${t('hskSoon')}</p></article>`;
-  document.getElementById('courseList').innerHTML = COURSES.filter(c => !c.hsk).map((c, i) => {
+  const courseList = document.getElementById('courseList');
+  if (courseList) courseList.innerHTML = COURSES.filter(c => !c.hsk).map((c, i) => {
     const all = allLessons(c), dn = all.filter(l => Store.isDone(l.id)).length, p = pct(dn, all.length);
     return `<a class="course-card" href="${dn ? nextStep(c) : courseUrl(c)}"><div class="course-top">${glyph(c)}<span class="course-step">${i + 1}</span></div><h3>${esc(L(c.title))}</h3><p>${esc(L(c.desc))}</p><div class="course-foot">${meter(p)}<small>${dn} / ${all.length} ${t('lessons')} · ${c.modules.length} ${t('modules')}</small></div><span class="course-go">${dn ? t('continue') : t('open')} →</span></a>`;
   }).join('');
@@ -1004,7 +1019,7 @@ function feedback() {
 }
 
 function about() {
-  app().innerHTML = `<section class="section"><div class="container narrow about"><h1>${t('aboutTitle')}</h1>${t('aboutText').map(p => `<p>${p}</p>`).join('')}<div class="tools"><a class="primary-btn" href="index.html">${t('start')} →</a><a class="secondary-btn" href="feedback.html">${t('navFeedback')}</a></div></div></section>`;
+  app().innerHTML = `<section class="section"><div class="container narrow about"><h1>${t('aboutTitle')}</h1>${t('aboutText').map(p => `<p>${p}</p>`).join('')}<div class="tools"><a class="primary-btn" href="courses.html">${t('start')} →</a><a class="secondary-btn" href="feedback.html">${t('navFeedback')}</a></div></div></section>`;
 }
 
 /* ---------- boot ---------- */
@@ -1015,7 +1030,7 @@ async function boot() {
   if (page === 'feedback') return feedback();
   if (page === 'about') return about();
   await Store.pulled; // signed-in progress first, so locks and ✓ are right
-  ({home, course, lesson, test, me})[page]?.();
+  ({home, courses, course, lesson, test, me})[page]?.();
 }
 window.NihaoDebug = {COURSES, Store, Audio2, fillBlank, orderWords};
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
