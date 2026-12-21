@@ -28,7 +28,7 @@ const T = {
     takeTest:'Модуль тесті (≥70%)', retakeTest:'Тестті қайта тапсыру', leftN:n=>'Тестке дейін тағы '+n+' сабақ қалды.',
     courseRule:'Әр модульдің сабақтарын өтіп, тесттен 70% жинасаңыз, келесі модуль ашылады. Тіркелмей-ақ оқуға болады.', courseOpenRule:'Барлық жағдаяттар ашық — керегін таңдаңыз. Жағдаятты бітірген соң тест тапсыруға болады.',
     back:'← Курсқа', prev:'Алдыңғы', next:'Келесі', nextTest:'Модуль тестіне өту', backCourse:'Курсқа қайту',
-    normal:'▶ Тыңдау', slow:'▶ Баяу', record:'● Жазу', stopRec:'■ Тоқтату', reRecord:'● Қайта жазу', recHelp:'Жазба тек осы бетте сақталады, ешқайда жіберілмейді.',
+    normal:'▶ Тыңдау', slow:'▶ Баяу', record:'● Жазу', stopRec:'■ Тоқтату', reRecord:'● Қайта жазу', recHelp:'Жазғаннан кейін тон осы құрылғыда тексеріледі. Жазба ешқайда жіберілмейді, тек «Айтылым ұпайы» батырмасын бассаңыз ғана бағалауға жіберіледі.', recTarget:'Тексерілетіні', offTitle:'Интернетсіз оқу', offReady:'Сайт интернетсіз де ашылады: беттер мен сабақтар осы құрылғыда сақталды.', offNotReady:'Интернетсіз режим дайындалып жатыр, бетті жаңартқаннан кейін қосылады.', offAudioFull:'Барлық дыбыс жүктелді, интернетсіз де тыңдауға болады.', offAudioSome:n=>'Бір рет тыңдалған дыбыстар интернетсіз де ойнайды (қазір: '+n+'). Барлығы керек болса, бәрін бір рет жүктеп алыңыз.', offDownload:'⬇ Барлық дыбысты жүктеу (≈ 21 МБ)', offDownloading:p=>'Жүктеліп жатыр… '+p+'%', offDone:'Дайын.', offRemove:'Жүктелген дыбысты өшіру', offFail:'Жүктеу сәтсіз болды. Интернетті тексеріп, қайталаңыз.',
     recDone:'Жазылды — тыңдап, салыстырыңыз.', recNo:'Микрофонға рұқсат берілмеді. Дауыстап қайталасаңыз да болады.', recUnsupported:'Бұл браузер дыбыс жазуды қолдамайды.',
     playAll:'▶ Барлығы', strokes:'Жазылу реті', tryWrite:'Өзің жазып көр', writeDone:'Жарайсың! Дұрыс жаздыңыз.', words:'Мысал сөздер',
     practice:'Жаттығу', practiceDone:'✓ Жаттығу орындалды', practiceDoneText:'Келесі сабаққа өтуге болады.', correct:'Дұрыс!', answerIs:a=>'Дұрыс жауабы: '+a, wrongAns:a=>'Дұрыс жауабы: '+a+'. Қайталау тізіміне қосылды — тағы көріңіз.',
@@ -74,7 +74,7 @@ const T = {
     takeTest:'Тест модуля (≥70%)', retakeTest:'Пересдать тест', leftN:n=>'До теста осталось уроков: '+n+'.',
     courseRule:'Пройдите уроки модуля и наберите 70% в тесте — откроется следующий модуль. Учиться можно без регистрации.', courseOpenRule:'Все ситуации открыты — выбирайте нужную. После ситуации можно пройти тест.',
     back:'← К курсу', prev:'Назад', next:'Дальше', nextTest:'К тесту модуля', backCourse:'Вернуться к курсу',
-    normal:'▶ Слушать', slow:'▶ Медленно', record:'● Запись', stopRec:'■ Стоп', reRecord:'● Записать снова', recHelp:'Запись остаётся только на этой странице и никуда не отправляется.',
+    normal:'▶ Слушать', slow:'▶ Медленно', record:'● Запись', stopRec:'■ Стоп', reRecord:'● Записать снова', recHelp:'После записи тоны проверяются прямо на этом устройстве. Запись никуда не отправляется — только если нажать «Оценка произношения».', recTarget:'Проверяем', offTitle:'Учёба без интернета', offReady:'Сайт открывается и без интернета: страницы и уроки сохранены на этом устройстве.', offNotReady:'Офлайн-режим готовится и включится после обновления страницы.', offAudioFull:'Все аудио загружены — слушать можно и без интернета.', offAudioSome:n=>'Аудио, прослушанные хотя бы раз, играют и без интернета (сейчас: '+n+'). Чтобы были все, загрузите их один раз.', offDownload:'⬇ Загрузить все аудио (≈ 21 МБ)', offDownloading:p=>'Загрузка… '+p+'%', offDone:'Готово.', offRemove:'Удалить загруженные аудио', offFail:'Не удалось загрузить. Проверьте интернет и попробуйте ещё раз.',
     recDone:'Записано — послушайте и сравните.', recNo:'Нет доступа к микрофону. Можно просто повторять вслух.', recUnsupported:'Этот браузер не поддерживает запись.',
     playAll:'▶ Все', strokes:'Порядок черт', tryWrite:'Напиши сам', writeDone:'Отлично! Написано верно.', words:'Примеры слов',
     practice:'Упражнение', practiceDone:'✓ Упражнение выполнено', practiceDoneText:'Можно переходить к следующему уроку.', correct:'Верно!', answerIs:a=>'Правильный ответ: '+a, wrongAns:a=>'Правильный ответ: '+a+'. Добавлено в повторение — попробуйте ещё раз.',
@@ -620,7 +620,34 @@ function renderQuestion(host, q, onAnswer) {
 /* ---------- lesson ---------- */
 let releaseRec = () => {};
 addEventListener('pagehide', () => releaseRec());
-function recorder(host) {
+// After a recording: tone check on this device (speech.js), and — only when the learner taps the button and is
+// signed in — a pronunciation score from /api/pronounce.
+async function toneCheck(box, blob, tg) {
+  const S = window.NHSpeech;
+  if (!S || !box || !tg?.py || !window.OfflineAudioContext) return;
+  const s = S.S[lang] || S.S.kk;
+  box.hidden = false; box.innerHTML = `<p class="muted">${s.checking}</p>`;
+  let pcm;
+  try { pcm = await S.decode16k(blob); } catch { box.innerHTML = `<p class="tone-msg">${s.notones}</p>`; return; }
+  const res = S.check(pcm, tg.hz, tg.py);
+  const next = encodeURIComponent(location.pathname.split('/').pop() + location.search);
+  box.innerHTML = `<div class="tone-part">${S.render(res, lang)}</div><div class="score-part"><button type="button" class="secondary-btn" data-score>${s.scoreBtn}</button><small class="muted">${s.sendNote}</small></div>`;
+  const part = box.querySelector('.score-part');
+  part.querySelector('[data-score]').onclick = async () => {
+    if (!Auth.user()) { part.innerHTML = `<p class="tone-msg">${s.login(next)}</p>`; return; }
+    part.innerHTML = `<p class="muted">${s.scoring}</p>`;
+    const token = (await Auth.client()?.auth.getSession())?.data?.session?.access_token;
+    if (!token) { part.innerHTML = `<p class="tone-msg">${s.login(next)}</p>`; return; }
+    const j = await S.score(pcm, tg.hz, token);
+    part.innerHTML = S.scoreHtml(j, lang);
+    // Azure also says where each syllable starts and ends: re-check the tones with that timing.
+    if (!j.error && !res.error && j.syllables?.length === res.items.length && j.syllables.every(x => x.dur > 0)) {
+      const again = S.check(pcm, tg.hz, tg.py, j.syllables, {learn: false});
+      if (!again.error) box.querySelector('.tone-part').innerHTML = S.render(again, lang);
+    }
+  };
+}
+function recorder(host, getTarget = () => null) {
   const b = host.querySelector('[data-rec]'), status = host.querySelector('.rec-status'), audio = host.querySelector('audio');
   if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) { b.disabled = true; status.textContent = t('recUnsupported'); return; }
   let stream, rec, url, timer;
@@ -632,7 +659,12 @@ function recorder(host) {
       stream = await navigator.mediaDevices.getUserMedia({audio:true});
       const parts = []; rec = new MediaRecorder(stream);
       rec.ondataavailable = e => { if (e.data.size) parts.push(e.data); };
-      rec.onstop = () => { clearTimeout(timer); stop(); if (url) URL.revokeObjectURL(url); url = URL.createObjectURL(new Blob(parts, {type:rec.mimeType})); audio.src = url; audio.hidden = false; b.textContent = t('reRecord'); status.textContent = t('recDone'); };
+      rec.onstop = () => {
+        clearTimeout(timer); stop(); if (url) URL.revokeObjectURL(url);
+        const blob = new Blob(parts, {type:rec.mimeType});
+        url = URL.createObjectURL(blob); audio.src = url; audio.hidden = false; b.textContent = t('reRecord'); status.textContent = t('recDone');
+        toneCheck(host.querySelector('.tone-result'), blob, getTarget());
+      };
       rec.start(); b.textContent = t('stopRec'); timer = setTimeout(() => rec.state === 'recording' && rec.stop(), 30000);
     } catch { stop(); status.textContent = t('recNo'); }
   };
@@ -696,7 +728,7 @@ function lesson() {
   app().innerHTML = `<section class="section lesson-section"><div class="container narrow">
     <div class="lesson-top"><a href="${back}">${t('back')}</a>${c.id === 'pinyin' ? '' : '<button type="button" class="py-toggle" id="pyToggle"></button>'}<span>${esc(L(m.title))} · ${l.li + 1} / ${m.lessons.length}</span></div>
     <article class="lesson-card">${body}
-      <section class="tool-box"><div class="tools">${btn(l.kind === 'set' || l.kind === 'gram' ? t('playAll') : t('normal'), 'data-rate="1"')}${btn(t('slow'), 'data-rate="0.7"')}${btn(t('record'), 'data-rec')}</div><p class="rec-status muted">${t('recHelp')}</p><audio controls hidden></audio></section>
+      <section class="tool-box"><div class="tools">${btn(l.kind === 'set' || l.kind === 'gram' ? t('playAll') : t('normal'), 'data-rate="1"')}${btn(t('slow'), 'data-rate="0.7"')}${btn(t('record'), 'data-rec')}</div><p class="rec-target"></p><p class="rec-status muted">${t('recHelp')}</p><audio controls hidden></audio><div class="tone-result" aria-live="polite" hidden></div></section>
       ${sayWrite ? '<section class="write-area" id="writeArea"></section>' : ''}
       <section class="practice" id="practice"></section>
       <div class="lesson-actions"><a class="secondary-btn" href="${prevUrl}">${t('prev')}</a><a class="primary-btn" id="nextBtn" href="${nextUrl}">${last ? t('nextTest') : t('next')} →</a></div>
@@ -713,7 +745,22 @@ function lesson() {
   root.querySelectorAll('[data-cell]').forEach(b => b.onclick = () => { const [gi, i] = b.dataset.cell.split('-'); Audio2.play(l.groups[gi].cells[i][1]); });
   root.querySelectorAll('[data-word]').forEach(b => b.onclick = () => Audio2.play(l.words[+b.dataset.word][0]));
   root.querySelector('.hz')?.addEventListener('click', () => Audio2.play(l.hz));
-  recorder(root.querySelector('.tool-box'));
+  // What the recording is checked against: the lesson's phrase, or the item / example / word tapped last.
+  const row = x => ({hz: x[0], py: x[1]});
+  let target = l.kind === 'set' ? row(l.items[0]) : l.kind === 'gram' ? row(l.ex[0]) : l.kind === 'chart' ? {hz: chartCells(l)[0][1], py: chartCells(l)[0][0]} : {hz: l.hz, py: l.py};
+  const targetLine = root.querySelector('.rec-target');
+  const showTarget = () => { targetLine.innerHTML = target.py ? `${t('recTarget')}: <b>${esc(target.hz)}</b> ${toneHtml(target.py)}` : ''; };
+  root.addEventListener('click', e => {
+    const b = e.target.closest('[data-item],[data-ex],[data-cell],[data-word]'); if (!b) return;
+    const d = b.dataset;
+    if (d.item != null) target = row(l.items[+d.item]);
+    else if (d.ex != null) target = row(l.ex[+d.ex]);
+    else if (d.word != null) target = row(l.words[+d.word]);
+    else if (d.cell != null) { const [gi, i] = d.cell.split('-').map(Number), x = l.groups[gi].cells[i]; target = {hz: x[1], py: x[0]}; }
+    showTarget();
+  });
+  showTarget();
+  recorder(root.querySelector('.tool-box'), () => target);
   if (l.kind === 'char') {
     const status = root.querySelector('#writeStatus');
     loadHanziWriter().then(HW => {
@@ -934,6 +981,7 @@ function me() {
     <div class="stats">${[[Store.streak(s.days), t('stStreak')], [(s.days || []).length, t('stDays')], [doneCount, t('stLessons')], [due.length, t('stDue')]].map(([n, l]) => `<div><b>${n}</b><small>${l}</small></div>`).join('')}</div>
     <div class="account"><span class="eyebrow">${t('account')}</span>${u ? `<p>${esc(u.email)}<br><small class="muted">${t('synced')}</small></p>` : `<p>${t('guestText')}<br><small class="muted">${t('guestHint')}</small></p><div class="tools"><a class="primary-btn" href="auth.html?mode=signup&next=me.html">${t('signup')}</a><a class="secondary-btn" href="auth.html?next=me.html">${t('signin')}</a></div>`}</div>
     <ul class="progress-list">${COURSES.map(c => { const all = allLessons(c), d = all.filter(l => Store.isDone(l.id)).length; return `<li><a href="${d ? nextStep(c) : courseUrl(c)}"><span class="pl-title">${glyph(c)} ${esc(L(c.title))}</span>${meter(pct(d, all.length))}<small>${d} / ${all.length} ${t('lessons')}</small><b>${d >= all.length ? '✓' : (d ? t('continue') : t('start')) + ' →'}</b></a></li>`; }).join('')}</ul>
+    <section class="offline-card" id="offlineCard"></section>
     <section id="review" class="review"><h2>${t('reviewTitle')}</h2><p class="muted">${due.length ? t('reviewN', due.length) : t('reviewEmpty')}</p><div class="review-list"></div></section>
   </div></section>`;
   const list = app().querySelector('.review-list');
@@ -947,6 +995,45 @@ function me() {
     list.appendChild(card);
   });
   if (location.hash === '#review') document.getElementById('review')?.scrollIntoView();
+  offlineCard(document.getElementById('offlineCard'));
+}
+
+/* ---------- offline: status + "download all audio" (sw.js keeps pages and every clip heard once) ---------- */
+async function offlineCard(box) {
+  if (!box) return;
+  if (!('serviceWorker' in navigator) || !window.caches) { box.hidden = true; return; }
+  const draw = async (note = '') => {
+    const ready = !!navigator.serviceWorker.controller;
+    const cache = await caches.open('nh-audio'), full = !!(await cache.match('zh.bin'));
+    const clips = full ? 0 : (await cache.keys()).filter(r => r.url.includes('zh.bin?r=')).length;
+    box.innerHTML = `<h2>📶 ${t('offTitle')}</h2><p>${ready ? '✓ ' + t('offReady') : t('offNotReady')}</p>
+      <p>${full ? '✓ ' + t('offAudioFull') : t('offAudioSome', clips)}</p>${note}
+      <div class="tools">${full ? btn(t('offRemove'), 'data-off-remove') : btn(t('offDownload'), 'data-off-get')}</div>`;
+    box.querySelector('[data-off-get]')?.addEventListener('click', download);
+    box.querySelector('[data-off-remove]')?.addEventListener('click', async () => { await cache.delete('zh.bin'); draw(); });
+  };
+  const download = async () => {
+    if (!navigator.onLine) return draw(`<p class="tone-msg">${t('offFail')}</p>`);
+    box.querySelector('.tools').innerHTML = `<div class="offline-bar"><i></i></div><p class="muted" data-pct>${t('offDownloading', 0)}</p>`;
+    const bar = box.querySelector('.offline-bar i'), pct = box.querySelector('[data-pct]');
+    try {
+      const res = await fetch('zh.bin', {cache: 'no-store'});
+      if (!res.ok || !res.body) throw new Error('http');
+      const total = Number(res.headers.get('Content-Length')) || 0, reader = res.body.getReader(), parts = [];
+      let got = 0;
+      for (;;) {
+        const {done, value} = await reader.read(); if (done) break;
+        parts.push(value); got += value.length;
+        if (total) { const p = Math.round(got / total * 100); bar.style.width = p + '%'; pct.textContent = t('offDownloading', p); }
+      }
+      const cache = await caches.open('nh-audio');
+      await cache.put('zh.bin', new Response(new Blob(parts), {headers: {'Content-Type': 'application/octet-stream'}}));
+      await cache.add('index.json').catch(() => {});
+      for (const r of await cache.keys()) if (r.url.includes('zh.bin?r=')) await cache.delete(r); // single clips no longer needed
+      draw(`<p class="muted">${t('offDone')}</p>`);
+    } catch { draw(`<p class="tone-msg">${t('offFail')}</p>`); }
+  };
+  draw();
 }
 
 /* ---------- sign in / sign up ---------- */
@@ -1033,5 +1120,7 @@ async function boot() {
   ({home, courses, course, lesson, test, me})[page]?.();
 }
 window.NihaoDebug = {COURSES, Store, Audio2, fillBlank, orderWords};
+// Offline use (sw.js): pages, scripts and every clip heard once keep working without internet.
+if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register('sw.js').catch(() => {});
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();
